@@ -4,4 +4,4 @@
 
 ## Open-source contributions
 
-- source consistency checks: [PR #96](https://github.com/prooflinedev/session-recorder-chrome-extension/pull/96)
+- Built and integrated a dependency-free Node.js checker that catches drift between documented sharing limits and implementation, with fail-closed validation and regression tests. [PR #96](https://github.com/prooflinedev/session-recorder-chrome-extension/pull/96)
