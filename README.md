@@ -4,4 +4,4 @@
 
 ## Open-source contributions
 
-- [Added documentation/source consistency checks](https://github.com/prooflinedev/session-recorder-chrome-extension/pull/96): Added a dependency-free checker and tests to catch drift between documented sharing limits and enforced values, integrated with `pnpm test`.
+- source consistency checks: [PR #96](https://github.com/prooflinedev/session-recorder-chrome-extension/pull/96)
