@@ -15,7 +15,7 @@ I enjoy working close to the systems layer: designing APIs, handling data safely
 ## Selected work
 
 - **[OneShotLink](https://github.com/aman-ali07/OneShotLink)** — A self-hostable one-time secret-sharing service. It combines AES-256-GCM encryption at rest with Redis-backed, atomic one-time consumption, so a secret can be revealed once and then removed.
-- **[JitterLab](https://github.com/aman-ali07/JitterLab)** — A C++17/Linux UDP diagnostics engine for reproducible network-impairment experiments, jitter-buffer comparisons, and evidence-rich JSON/CSV reports.
+- **[JitterLab](https://github.com/aman-ali07/JitterLab)** — A C++17/Linux UDP diagnostics engine for reproducible network-impairment experiments, jitter-buffer comparisons, and evidence-rich JSON/CSV reports. [Live demo](https://aman-ali07.github.io/JitterLab/)
 - **[Puck Push & Pull](https://github.com/aman-ali07/puck-push-pull-plugin)** — A WordPress plugin for syncing themes and plugins with Git, including pre-deployment snapshots and automatic rollback for failed deployments.
 - **[NAMASTE-ICD CLI](https://github.com/aman-ali07/NAMASTE-ICD-CLI)** — A TypeScript CLI exploring interoperability between India's NAMASTE terminology and ICD-11, with code search, concept mapping, and FHIR workflows.
 
@@ -25,7 +25,7 @@ Built and integrated a dependency-free Node.js checker that detects drift betwee
 
 ## Tools I work with
 
-**Languages:** TypeScript, JavaScript, PHP, C++17, Python, Ruby  
+**Languages:** TypeScript, JavaScript, PHP, C++17, Python, Ruby
 **Platforms & tools:** Node.js, Linux/POSIX, Redis, WordPress, Git, Docker
 
 ## What I'm looking for
