@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://camo.githubusercontent.com/102f3616048ebfff7c2ad04b6df882e4a7c676b0ea93a139ebce2b17b1a05aa9/68747470733a2f2f692e67697068792e636f6d2f5254464e30684f5332474f344d2e676966" alt="Profile GIF" />
+  <img src="https://camo.githubusercontent.com/102f3616048ebfff7c2ad04b6df882e4a7c676b0ea93a139ebce2b17b1a05aa9/68747470733a2f2f692e67697068792e636f6d2f5254684e30684f5332474f344d2e676966" alt="Profile GIF" />
 </p>
 
 <h1 align="center">Hi, I'm Aman Ali 👋</h1>
